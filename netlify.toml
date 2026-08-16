@@ -1,0 +1,10 @@
+# Netlify build config (repo root = this gift-site folder).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app: always serve index.html (safe even for this one-pager).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
