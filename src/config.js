@@ -23,7 +23,7 @@ export const LOGIN_COPY = {
   eyebrow: "psst… this one's locked 🔒",
   title: "Hey, it's you 💗",
   subtitle:
-    "Just making sure it's really my favorite person. Log in to open your gift.",
+    "Just making sure it's really my Beba. Log in to open your gift.",
   usernameLabel: "Username",
   usernamePlaceholder: "who are you to me?",
   passwordLabel: "Password",

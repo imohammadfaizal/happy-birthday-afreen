@@ -59,7 +59,7 @@ function Modal({ moment, onClose }) {
           <div className="modal__emoji">{moment.emoji}</div>
           <h2 className="modal__title">{moment.title}</h2>
           <p className="modal__message">{moment.message}</p>
-          <p className="modal__sign">— With all my love</p>
+          <p className="modal__sign">— Your Beblu</p>
         </div>
       </div>
     </div>
@@ -96,9 +96,9 @@ export default function App() {
 
       <header className="hero">
         <p className="hero__eyebrow">a little gift, just for you</p>
-        <h1 className="hero__title">For You, My Love</h1>
+        <h1 className="hero__title">For You, My Beba</h1>
         <p className="hero__subtitle">
-          Twelve little notes for twelve kinds of days. Open the one you need —
+          Twelve little notes for twelve kinds of days. Open the one you need,
           I'll always be inside.
         </p>
       </header>
